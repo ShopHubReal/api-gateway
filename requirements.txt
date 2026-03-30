@@ -1,0 +1,18 @@
+# FastAPI and web framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# HTTP client for proxying
+httpx==0.26.0
+
+# Settings management
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# ASGI server
+uvloop==0.19.0  # Better event loop for production
+
+# Optional: JWT validation (if we decode locally instead of calling auth-service)
+# python-jose[cryptography]==3.3.0
+# passlib[bcrypt]==1.7.4
